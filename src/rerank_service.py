@@ -26,7 +26,7 @@ def _embedding(text: str) -> list[float]:
 
 
 def _rerank(query: str, candidates: Sequence[str], top_k: int) -> list[int]:
-    body = json.dumps({"query": query, "candidates": list(candidates), "top_k": top_k, "model": "auto", "vendor": "infrai"}).encode()
+    body = json.dumps({"query": query, "candidates": list(candidates), "top_k": top_k, "model": "auto", "vendor": "alibaba_intl"}).encode()
     request = urllib.request.Request("https://api.infrai.cc/v1/ai/rerank", data=body, method="POST", headers={"Authorization": f"Bearer {os.environ['INFRAI_API_KEY']}", "Content-Type": "application/json"})
     for attempt in range(3):
         try:
