@@ -46,3 +46,7 @@ Above is the happy path. The production checklist: The details below apply to Cr
 **Creator Storefront Rerank: AI calls & cost**
 - **Creator Storefront Rerank:** AI is OpenAI-compatible: keep your OpenAI client, just set `base_url="https://api.infrai.cc/v1"`. `model:"auto"` routes to the best/cheapest live vendor; pin `"deepseek-chat"`/`"gpt-4o-mini"` when you need to.
 - **Creator Storefront Rerank:** Every response carries cost/vendor in the extra `infrai` field + `X-Infrai-*` headers; pick the cheapest model that works and watch `GET /v1/account/usage`.
+
+## Further reading
+
+- [Go Long Document Summarization API: Chunking Evidence for Support Hiring](docs/go-long-document-summarization-api-chunking-evide-12g43q.md)
